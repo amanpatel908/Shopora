@@ -27,5 +27,5 @@ It supports user authentication, admin management, product handling, and order p
 
 ---
 
-## 📂 Project Structure
+
 
